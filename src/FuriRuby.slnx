@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/sample/">
+    <Project Path="sample/FuriRubySample.csproj" />
+  </Folder>
+  <Project Path="FuriRuby/FuriRuby.csproj" />
+</Solution>
