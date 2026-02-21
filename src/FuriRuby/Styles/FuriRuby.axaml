@@ -1,0 +1,29 @@
+﻿<Styles xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:local="clr-namespace:FuriRuby"
+        x:CompileBindings="True">
+  <Styles.Resources>
+    <ResourceDictionary>
+      <ControlTheme x:Key="{x:Type local:FuriRuby}" TargetType="local:FuriRuby">
+        <Setter Property="Template">
+          <ControlTemplate>
+            <StackPanel x:Name="PART_StackPanel"
+                        Orientation="{TemplateBinding ItemOrientation}"
+                        Spacing="{TemplateBinding ItemSpacing}">
+              <TextBlock x:Name="PART_Ruby"
+                         Text="{TemplateBinding RubyText}"
+                         FontSize="{TemplateBinding RubyFontSize}"
+                         HorizontalAlignment="{TemplateBinding RubyHorizontalAlignment}"
+                         TextAlignment="{TemplateBinding RubyTextAlignment}"
+                         VerticalAlignment="Center"/>
+              <TextBlock x:Name="PART_Text"
+                         Text="{TemplateBinding Text}"
+                         FontSize="{TemplateBinding FontSize}"
+                         Foreground="White"/>
+            </StackPanel>
+          </ControlTemplate>
+        </Setter>
+      </ControlTheme>
+    </ResourceDictionary>
+  </Styles.Resources>
+</Styles>
