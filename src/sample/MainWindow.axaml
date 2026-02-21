@@ -6,12 +6,57 @@
         mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
         x:Class="FuriRubySample.MainWindow"
         Title="FuriRubySample">
-    <StackPanel>
-        <Label Content="I am a label"/>
+    <StackPanel Spacing="10">
+        <Label Content="創造" FontSize="20"/>
         <furiruby:FuriRuby 
             RubyText="そうぞう"
-            RubyFontSize="7"
+            Background="Green"
+            RubyFontSize="8"
+            ItemSpacing="0"
             Text="創造"
+            FontSize="24"
+            RubyTextAlignment="Justify"
+            Margin="0"
+            Padding="0"/>
+        <furiruby:FuriRuby 
+            RubyText="わたし"
+            Background="Green"
+            RubyFontSize="8"
+            ItemSpacing="0"
+            Text="私"
             FontSize="20"/>
+        <TextBlock FontSize="20"
+            Background="Blue"
+            VerticalAlignment="Bottom"
+            HorizontalAlignment="Left"
+            TextWrapping="Wrap"
+            Margin="0"
+            Padding="0">
+            <furiruby:FuriRuby 
+                RubyText="わたし"
+                RubyFontSize="8"
+                ItemSpacing="0"
+                Text="私"
+                FontSize="20"/>
+            <furiruby:FuriRuby 
+                RubyText=""
+                RubyFontSize="8"
+                ItemSpacing="0"
+                Text="は"
+                FontSize="20"/>
+            <furiruby:FuriRuby 
+                RubyText="そうぞう"
+                RubyFontSize="8"
+                ItemSpacing="0"
+                Text="創造"
+                FontSize="20"
+                RubyTextAlignment="Left"/>
+            <furiruby:FuriRuby 
+                RubyText=""
+                RubyFontSize="8"
+                ItemSpacing="0"
+                Text="するものです。"
+                FontSize="20"/>
+        </TextBlock>
     </StackPanel>
 </Window>

@@ -51,26 +51,35 @@ public class FuriRuby : TemplatedControl
         set => SetValue(RubyTextProperty, value);
     }
 
-    public static readonly StyledProperty<int> RubyFontSizeProperty =
-        AvaloniaProperty.Register<FuriRuby, int>(nameof(RubyFontSize), defaultValue: 6);
+    public static readonly StyledProperty<double> RubyFontSizeProperty =
+        AvaloniaProperty.Register<FuriRuby, double>(nameof(RubyFontSize), defaultValue: 6.0);
 
-    public int RubyFontSize
+    public double RubyFontSize
     {
         get => GetValue(RubyFontSizeProperty);
         set => SetValue(RubyFontSizeProperty, value);
     }
 
-    public static readonly StyledProperty<HorizontalAlignment> RubyHorizontalAlignmentProperty =
-        AvaloniaProperty.Register<FuriRuby, HorizontalAlignment>(nameof(RubyHorizontalAlignment), defaultValue: HorizontalAlignment.Stretch);
+    public static readonly StyledProperty<FontFamily> RubyFontFamilyProperty =
+        AvaloniaProperty.Register<FuriRuby, FontFamily>(nameof(RubyFontSize), defaultValue: FontFamily.Default);
 
-    public HorizontalAlignment RubyHorizontalAlignment
+    public FontFamily RubyFontFamily
     {
-        get => GetValue(RubyHorizontalAlignmentProperty);
-        set => SetValue(RubyHorizontalAlignmentProperty, value);
+        get => GetValue(RubyFontFamilyProperty);
+        set => SetValue(RubyFontFamilyProperty, value);
+    }
+
+    public static readonly StyledProperty<FontWeight> RubyFontWeightProperty =
+        AvaloniaProperty.Register<FuriRuby, FontWeight>(nameof(RubyFontWeight), defaultValue: FontWeight.Regular);
+
+    public FontWeight RubyFontWeight
+    {
+        get => GetValue(RubyFontWeightProperty);
+        set => SetValue(RubyFontWeightProperty, value);
     }
 
     public static readonly StyledProperty<TextAlignment> RubyTextAlignmentProperty =
-        AvaloniaProperty.Register<FuriRuby, TextAlignment>(nameof(RubyTextAlignment), defaultValue: TextAlignment.Left);
+        AvaloniaProperty.Register<FuriRuby, TextAlignment>(nameof(RubyTextAlignment), defaultValue: TextAlignment.Justify);
 
     public TextAlignment RubyTextAlignment
     {
@@ -96,9 +105,5 @@ public class FuriRuby : TemplatedControl
     protected override void OnPropertyChanged(AvaloniaPropertyChangedEventArgs change)
     {
         base.OnPropertyChanged(change);
-    }
-
-    private void UpdateVisualStates()
-    {
     }
 }
